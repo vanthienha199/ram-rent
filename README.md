@@ -4,7 +4,11 @@
 
 ![The bill of one Mac: apps owe $51.46, led by Google Chrome with $17.68, and 7 copies of the Chromium browser engine are running](assets/hero.png)
 
-The picture is a real bill of my Mac on December 25, 2026. `python3 scripts/snapshot.py --draw` draws it again from [the saved reading](docs/data/this_mac.json). [This 21 second film](assets/film.mp4) shows it at work.
+The picture is a real bill of my Mac on December 25, 2026. `python3 scripts/snapshot.py --draw` draws it again from [the saved reading](docs/data/this_mac.json).
+
+The same in 21 seconds:
+
+https://github.com/user-attachments/assets/0b703f22-0a70-4c81-838f-b3a8b71fcddc
 
 **One number to check:** the bill charges $13.72 per GB. That is $439 for a 32 GB kit, divided by 32. `npx github:vanthienha199/ram-rent prices` prints it with the date and the link.
 
