@@ -1,0 +1,13 @@
+{
+  "name": "ram-rent",
+  "version": "0.1.0",
+  "description": "Every app pays rent for the RAM it holds. One command prints the bill.",
+  "license": "MIT",
+  "author": "Ha Le",
+  "homepage": "https://github.com/vanthienha199/ram-rent",
+  "repository": { "type": "git", "url": "git+https://github.com/vanthienha199/ram-rent.git" },
+  "bin": { "ram-rent": "bin/ram-rent.js" },
+  "files": ["bin/", "main.py", "ramrent/*.py", "ramrent/data/*.csv"],
+  "engines": { "node": ">=16" },
+  "keywords": ["ram", "memory", "chromium", "electron", "cli", "macos", "linux"]
+}

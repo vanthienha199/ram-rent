@@ -1,0 +1,110 @@
+kind,name,match
+agent,Claude Code,claude|/claude/versions/|/claude-code/
+agent,Codex,codex|/@openai/codex/
+agent,Gemini CLI,gemini|/gemini-cli/
+agent,Cursor Agent,cursor-agent
+agent,aider,aider
+agent,opencode,opencode
+agent,Copilot CLI,copilot
+agent,Goose,goose
+agent,Amp,amp
+agent,Qwen Code,qwen
+terminal,Terminal,terminal|gnome-terminal-server|gnome-terminal
+terminal,iTerm2,iterm2|iterm
+terminal,Ghostty,ghostty
+terminal,Warp,warp
+terminal,kitty,kitty
+terminal,Alacritty,alacritty
+terminal,WezTerm,wezterm|wezterm-gui
+terminal,Konsole,konsole
+terminal,tmux,tmux
+terminal,Hyper,hyper
+terminal,Windows Terminal,windowsterminal
+app,Google Chrome,google chrome|chrome
+app,Chromium,chromium|chromium-browser
+app,Chrome for Testing,google chrome for testing|chrome-headless-shell|headless_shell
+app,Edge WebView2,msedgewebview2
+app,Microsoft Edge,microsoft edge|msedge
+app,Brave Browser,brave browser|brave
+app,Arc,arc
+app,Vivaldi,vivaldi|vivaldi-bin
+app,Opera,opera
+app,Firefox,firefox|firefox-bin
+app,Safari,safari
+app,Slack,slack
+app,Discord,discord
+app,Microsoft Teams,microsoft teams|teams|teams-for-linux
+app,Zoom,zoom.us|zoom
+app,WhatsApp,whatsapp
+app,Signal,signal|signal-desktop
+app,Telegram,telegram|telegram-desktop
+app,Spotify,spotify
+app,Notion,notion
+app,Obsidian,obsidian
+app,Figma,figma
+app,Linear,linear
+app,1Password,1password
+app,Bitwarden,bitwarden
+app,Visual Studio Code,visual studio code|code|code-oss|codium
+app,Cursor,cursor
+app,Windsurf,windsurf
+app,Zed,zed
+app,Xcode,xcode
+app,Simulator,simulator|/coresimulator/|.simruntime/
+app,Android Studio,android studio|studio
+app,IntelliJ IDEA,intellij idea|idea
+app,PyCharm,pycharm
+app,Docker Desktop,docker|docker desktop|dockerd|com.docker.backend
+app,Postman,postman
+app,Claude,claude desktop|claude
+app,ChatGPT,chatgpt
+app,Ollama,ollama
+app,LM Studio,lm studio
+app,Steam,steam|steam_osx
+app,OBS,obs
+app,Blender,blender
+app,Microsoft Word,microsoft word
+app,Microsoft Excel,microsoft excel
+app,Microsoft PowerPoint,microsoft powerpoint
+app,Microsoft Outlook,microsoft outlook
+app,OneDrive,onedrive
+app,Dropbox,dropbox
+app,Finder,finder
+app,Mail,mail
+app,Music,music
+app,Messages,messages
+app,Photos,photos
+app,Preview,preview
+app,Notes,notes
+app,Calendar,calendar
+app,QuickTime Player,quicktime player
+app,Activity Monitor,activity monitor
+app,Keynote,keynote
+app,Pages,pages
+app,Numbers,numbers
+app,TextEdit,textedit
+app,Cloudflare WARP,cloudflare warp|warp-svc
+app,Microsoft AutoUpdate,microsoft autoupdate
+app,Thunderbird,thunderbird
+app,GNOME Shell,gnome-shell
+app,KDE Plasma,plasmashell
+cli,Node.js,node|nodejs
+cli,npm,npm|npx
+cli,Python,python|python3|/python.framework/
+cli,Java,java
+cli,PostgreSQL,postgres
+cli,MySQL,mysqld
+cli,Redis,redis-server
+cli,ffmpeg,ffmpeg
+cli,git,git
+cli,ssh,ssh|sshd
+cli,zsh,zsh
+cli,bash,bash
+cli,sh,sh
+cli,fish,fish
+cli,Docker engine,containerd|containerd-shim
+cli,rust-analyzer,rust-analyzer
+cli,gopls,gopls
+cli,bun,bun
+cli,deno,deno
+cli,uv,uv|uvx

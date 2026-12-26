@@ -1,0 +1,33 @@
+name: test
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [macos-15, macos-15-intel, ubuntu-latest, windows-latest]
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 10
+    defaults:
+      run:
+        shell: bash
+    steps:
+      - uses: actions/checkout@v7
+      - name: Tests
+        run: |
+          if [ -x /usr/bin/python3 ]; then PY=/usr/bin/python3; else PY=python; fi
+          "$PY" --version
+          "$PY" -X utf8 -m unittest -v
+      - name: Real bill of this machine, started the way npx does it
+        run: |
+          node bin/ram-rent.js
+          node bin/ram-rent.js row
+          node bin/ram-rent.js card --no-names

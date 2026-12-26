@@ -1,0 +1,423 @@
+{
+ "taken": 1798186451.326219,
+ "system": "macOS",
+ "chip": "Apple M4",
+ "ram": 17179869184,
+ "price": {
+  "name": "ddr5",
+  "currency": "USD",
+  "price": 439.0,
+  "gigabytes": 32.0,
+  "date": "2026-12-21",
+  "what": "cheapest new 32 GB DDR5-6000 kit in US shops",
+  "source": "https://www.tomshardware.com/pc-components/ram/ram-price-index-2026-lowest-price-on-ddr5-and-ddr4-memory-of-all-capacities",
+  "each": 13.71875
+ },
+ "tenants": [
+  {
+   "name": "Google Chrome",
+   "kind": "app",
+   "known": true,
+   "held": 1383894648,
+   "away": 23376592896,
+   "count": 146,
+   "copies": 3,
+   "left": 0,
+   "rent": 17.68144285515882
+  },
+  {
+   "name": "Claude Code",
+   "kind": "agent",
+   "known": true,
+   "held": 855502512,
+   "away": 2057158656,
+   "count": 14,
+   "copies": 0,
+   "left": 0,
+   "rent": 10.93039762834087
+  },
+  {
+   "name": "MCP helpers",
+   "kind": "agent",
+   "known": true,
+   "held": 790171656,
+   "away": 6363578368,
+   "count": 142,
+   "copies": 0,
+   "left": 0,
+   "rent": 10.095692617585883
+  },
+  {
+   "name": "Started by agents",
+   "kind": "agent",
+   "known": true,
+   "held": 257995280,
+   "away": 1443053568,
+   "count": 156,
+   "copies": 0,
+   "left": 0,
+   "rent": 3.29629773972556
+  },
+  {
+   "name": "Terminal",
+   "kind": "terminal",
+   "known": true,
+   "held": 148243848,
+   "away": 154566656,
+   "count": 1,
+   "copies": 0,
+   "left": 0,
+   "rent": 1.894049616297707
+  },
+  {
+   "name": "Visual Studio Code",
+   "kind": "app",
+   "known": true,
+   "held": 89328280,
+   "away": 984350720,
+   "count": 11,
+   "copies": 1,
+   "left": 0,
+   "rent": 1.1413100559730083
+  },
+  {
+   "name": "Node.js",
+   "kind": "cli",
+   "known": true,
+   "held": 84105872,
+   "away": 314998784,
+   "count": 3,
+   "copies": 0,
+   "left": 0,
+   "rent": 1.0745855341665447
+  },
+  {
+   "name": "Python",
+   "kind": "cli",
+   "known": true,
+   "held": 80822776,
+   "away": 97386496,
+   "count": 7,
+   "copies": 0,
+   "left": 0,
+   "rent": 1.0326387903187424
+  },
+  {
+   "name": "Zoom",
+   "kind": "app",
+   "known": true,
+   "held": 76880400,
+   "away": 1656193024,
+   "count": 11,
+   "copies": 1,
+   "left": 0,
+   "rent": 0.9822687017731369
+  },
+  {
+   "name": "Slack",
+   "kind": "app",
+   "known": true,
+   "held": 60874256,
+   "away": 709476352,
+   "count": 8,
+   "copies": 1,
+   "left": 0,
+   "rent": 0.7777648973278701
+  },
+  {
+   "name": "Other programs",
+   "kind": "cli",
+   "known": true,
+   "held": 32490496,
+   "away": 375750656,
+   "count": 11,
+   "copies": 0,
+   "left": 0,
+   "rent": 0.415117472410202
+  },
+  {
+   "name": "Cloudflare WARP",
+   "kind": "app",
+   "known": true,
+   "held": 27444400,
+   "away": 332283904,
+   "count": 2,
+   "copies": 0,
+   "left": 0,
+   "rent": 0.3506456152535975
+  },
+  {
+   "name": "1Password",
+   "kind": "app",
+   "known": true,
+   "held": 22578176,
+   "away": 92454912,
+   "count": 5,
+   "copies": 1,
+   "left": 0,
+   "rent": 0.28847190737724304
+  },
+  {
+   "name": "Finder",
+   "kind": "app",
+   "known": true,
+   "held": 18777288,
+   "away": 94666752,
+   "count": 1,
+   "copies": 0,
+   "left": 0,
+   "rent": 0.23990955180488527
+  },
+  {
+   "name": "Microsoft AutoUpdate",
+   "kind": "app",
+   "known": true,
+   "held": 16777216,
+   "away": 41943040,
+   "count": 2,
+   "copies": 0,
+   "left": 0,
+   "rent": 0.21435546875
+  },
+  {
+   "name": "An app",
+   "kind": "app",
+   "known": false,
+   "held": 11419648,
+   "away": 144572416,
+   "count": 9,
+   "copies": 0,
+   "left": 0,
+   "rent": 0.1459040641784668
+  },
+  {
+   "name": "Preview",
+   "kind": "app",
+   "known": true,
+   "held": 8471728,
+   "away": 160022528,
+   "count": 1,
+   "copies": 0,
+   "left": 0,
+   "rent": 0.10823972383514047
+  },
+  {
+   "name": "Keynote",
+   "kind": "app",
+   "known": true,
+   "held": 8388608,
+   "away": 205520896,
+   "count": 1,
+   "copies": 0,
+   "left": 0,
+   "rent": 0.107177734375
+  },
+  {
+   "name": "Safari",
+   "kind": "app",
+   "known": true,
+   "held": 8373248,
+   "away": 3571712,
+   "count": 2,
+   "copies": 0,
+   "left": 0,
+   "rent": 0.10698148608207703
+  },
+  {
+   "name": "Messages",
+   "kind": "app",
+   "known": true,
+   "held": 7340032,
+   "away": 83886080,
+   "count": 1,
+   "copies": 0,
+   "left": 0,
+   "rent": 0.093780517578125
+  },
+  {
+   "name": "PostgreSQL",
+   "kind": "cli",
+   "known": true,
+   "held": 6375424,
+   "away": 394690560,
+   "count": 7,
+   "copies": 0,
+   "left": 0,
+   "rent": 0.08145612478256226
+  },
+  {
+   "name": "OneDrive",
+   "kind": "app",
+   "known": true,
+   "held": 5817344,
+   "away": 35241984,
+   "count": 2,
+   "copies": 0,
+   "left": 0,
+   "rent": 0.07432577013969421
+  },
+  {
+   "name": "QuickTime Player",
+   "kind": "app",
+   "known": true,
+   "held": 5242880,
+   "away": 85983232,
+   "count": 1,
+   "copies": 0,
+   "left": 0,
+   "rent": 0.066986083984375
+  },
+  {
+   "name": "TextEdit",
+   "kind": "app",
+   "known": true,
+   "held": 5242880,
+   "away": 16777216,
+   "count": 1,
+   "copies": 0,
+   "left": 0,
+   "rent": 0.066986083984375
+  },
+  {
+   "name": "An app",
+   "kind": "app",
+   "known": false,
+   "held": 5242880,
+   "away": 10485760,
+   "count": 1,
+   "copies": 0,
+   "left": 0,
+   "rent": 0.066986083984375
+  },
+  {
+   "name": "Music",
+   "kind": "app",
+   "known": true,
+   "held": 4392136,
+   "away": 78217216,
+   "count": 1,
+   "copies": 0,
+   "left": 0,
+   "rent": 0.05611648387275636
+  },
+  {
+   "name": "zsh",
+   "kind": "cli",
+   "known": true,
+   "held": 2444288,
+   "away": 32997376,
+   "count": 6,
+   "copies": 0,
+   "left": 0,
+   "rent": 0.031229645013809204
+  },
+  {
+   "name": "Calendar",
+   "kind": "app",
+   "known": true,
+   "held": 1048576,
+   "away": 15728640,
+   "count": 1,
+   "copies": 0,
+   "left": 0,
+   "rent": 0.013397216796875
+  },
+  {
+   "name": "An app",
+   "kind": "app",
+   "known": false,
+   "held": 1048576,
+   "away": 14680064,
+   "count": 1,
+   "copies": 0,
+   "left": 0,
+   "rent": 0.013397216796875
+  },
+  {
+   "name": "Redis",
+   "kind": "cli",
+   "known": true,
+   "held": 950272,
+   "away": 3309568,
+   "count": 1,
+   "copies": 0,
+   "left": 0,
+   "rent": 0.012141227722167969
+  },
+  {
+   "name": "An app",
+   "kind": "app",
+   "known": false,
+   "held": 360448,
+   "away": 3276800,
+   "count": 1,
+   "copies": 0,
+   "left": 0,
+   "rent": 0.004605293273925781
+  },
+  {
+   "name": "An app",
+   "kind": "app",
+   "known": false,
+   "held": 0,
+   "away": 25165824,
+   "count": 1,
+   "copies": 0,
+   "left": 0,
+   "rent": 0.0
+  },
+  {
+   "name": "An app",
+   "kind": "app",
+   "known": false,
+   "held": 0,
+   "away": 24117248,
+   "count": 1,
+   "copies": 0,
+   "left": 0,
+   "rent": 0.0
+  }
+ ],
+ "held": 4028046072,
+ "away": 39432699904,
+ "rent": 51.46465920866467,
+ "wish": 503.8151068687439,
+ "worth": 219.5,
+ "own": 1938461944,
+ "own_away": 4772921344,
+ "squeezed": 6837059584,
+ "disk": 21395079168,
+ "rest": 4376301584,
+ "over": 0,
+ "checked": 55,
+ "copies": [
+  {
+   "name": "Google Chrome",
+   "copies": 3
+  },
+  {
+   "name": "1Password",
+   "copies": 1
+  },
+  {
+   "name": "Slack",
+   "copies": 1
+  },
+  {
+   "name": "Visual Studio Code",
+   "copies": 1
+  },
+  {
+   "name": "Zoom",
+   "copies": 1
+  }
+ ],
+ "agents": {
+  "held": 1903669448,
+  "away": 9863790592,
+  "count": 312,
+  "left": 0,
+  "rent": 24.322387985652313
+ },
+ "unit": "bytes"
+}

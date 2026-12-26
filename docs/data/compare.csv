@@ -1,0 +1,5 @@
+ram_rent,bytes,second_source,bytes
+"your programs, RAM + STORED",47017911224,"the same programs, asked one by one (proc_pid_rusage)",47045131240
+"all programs, IN RAM",5424184248,anonymous memory in RAM (vm_stat),2746712064
+"all programs, STORED",44947406848,memory inside the compressor and swap (vm_stat),52335140864
+"all programs, IN RAM",5424184248,the same from top alone (MEM - CMPRS),7386883072
