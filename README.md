@@ -10,6 +10,8 @@ The same in 21 seconds:
 
 https://github.com/user-attachments/assets/0b703f22-0a70-4c81-838f-b3a8b71fcddc
 
+If this is useful to you, a star helps other people find it.
+
 **One number to check:** the bill charges $13.72 per GB. That is $439 for a 32 GB kit, divided by 32. `npx github:vanthienha199/ram-rent prices` prints it with the date and the link.
 
 ## Run it
