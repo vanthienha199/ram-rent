@@ -1,6 +1,8 @@
 # ram-rent
 
-**Every app pays rent for the RAM it holds. One command prints the bill.**
+**Every app pays rent for the RAM it holds. One command prints the bill.** Rent is what that much RAM costs in a shop, once, not per month. On my Mac my coding agents held 1.77 GB, and Chrome held 1.29 GB.
+
+[Activity Monitor](https://support.apple.com/guide/activity-monitor/welcome/mac) lists processes one by one. ram-rent adds up each app with all its helpers, and counts your coding agents.
 
 ![The bill of one Mac: apps owe $51.46, led by Google Chrome with $17.68, and 7 copies of the Chromium browser engine are running](assets/hero.png)
 
@@ -12,7 +14,7 @@ https://github.com/user-attachments/assets/0b703f22-0a70-4c81-838f-b3a8b71fcddc
 
 If this is useful to you, a star helps other people find it.
 
-**One number to check:** the bill charges $13.72 per GB. That is $439 for a 32 GB kit, divided by 32. `npx github:vanthienha199/ram-rent prices` prints it with the date and the link.
+**One number to check:** the bill charges $13.72 per GB. That is $439 for a 32 GB kit, divided by 32. `npx github:vanthienha199/ram-rent prices` prints it with the date and the link. No terminal? [This page](https://vanthienha199.github.io/ram-rent/) shows the bill and does the sum for one app.
 
 ## Run it
 
